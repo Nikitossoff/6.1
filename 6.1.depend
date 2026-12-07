@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1796291944 source:d:\sugar\6.1\help.c
+	"help.h"
+
+1796291944 d:\sugar\6.1\help.h
+	<stdio.h>
+	<stdbool.h>
+
+1796291944 source:d:\sugar\6.1\main.c
+	<stdio.h>
+	<locale.h>
+	"help.h"
+
